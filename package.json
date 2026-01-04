@@ -1,0 +1,14 @@
+{
+  "name": "appteste",
+  "version": "1.0.0",
+  "description": "**Apps:**",
+  "scripts": {
+    "dev": "concurrently --kill-others \"cd appteste_app && yarn dev\" \"cd appteste_api && yarn api\"",
+    "prod": "concurrently --kill-others \"cd appteste_app && yarn prod\" \"cd appteste_api && yarn api\""
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
